@@ -1,15 +1,15 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
-Bundle-Name: Currency Convertion from BCB
-Bundle-SymbolicName: org.kenos.idempiere.timebasedlogin
+Bundle-Name: iDempiere Plugin : KenosSGI org.kenos.idempiere.timebasedlogin
+Bundle-SymbolicName: org.kenos.idempiere.timebasedlogin;singleton:=true
 Bundle-Version: 6.2.0.qualifier
+Bundle-Vendor: KenosSGI; Ken Longnan <ken.longnan@gmail.com>
+Bundle-RequiredExecutionEnvironment: JavaSE-17
 Automatic-Module-Name: org.kenos.idempiere.timebasedlogin
-Bundle-RequiredExecutionEnvironment: JavaSE-11
 Eclipse-RegisterBuddy: org.adempiere.tools
+Require-Capability: osgi.ee;filter:="(&(osgi.ee=JavaSE)(version>=17))"
 Require-Bundle: org.adempiere.base,
  org.adempiere.plugin.utils,
- org.eclipse.osgi.services;bundle-version="3.7.100",
- org.adempiere.ui.zk;bundle-version="6.2.0",
  joda-time
 Service-Component: OSGI-INF/*.xml
 Bundle-ActivationPolicy: lazy
